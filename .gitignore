@@ -1,0 +1,39 @@
+# Quartus generated files
+db/
+incremental_db/
+output_files/
+greybox_tmp/
+*.qws
+*.bak
+
+# MATLAB / Simulink
+*.asv
+*.autosave
+slprj/
+*.slxc
+
+# AutoCAD temporary files
+*.dwl
+*.dwl2
+*.sv$
+
+# Proteus
+*.workspace
+*.pdsbak
+
+# C++ build files
+*.exe
+*.o
+*.obj
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# Secrets and system files
+.env
+Thumbs.db
+desktop.ini
+~$*
