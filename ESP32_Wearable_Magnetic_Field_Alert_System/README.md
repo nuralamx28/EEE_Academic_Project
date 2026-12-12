@@ -48,6 +48,17 @@ B = sqrt(x² + y² + z²)
 
 The thresholds in the code are in **raw sensor counts after offset removal**, not calibrated µT values. A reading is sent about once a second, because the loop ends with a 1000 ms delay.
 
+## Android App
+
+The phone app (made with MIT App Inventor, screen name `Screen1`) connects to `ESP32_Magnet` over Bluetooth with the **Connect Bluetooth** button, then shows the connection state, the field value `B` and the status. The **Disconnect** button ends the link. Three readings from the working prototype:
+
+| SAFE | UNSAFE | DANGER |
+|---|---|---|
+| ![SAFE](images/03_app_safe.jpg) | ![UNSAFE](images/04_app_unsafe.jpg) | ![DANGER](images/05_app_danger.jpg) |
+| `B = 991` (below 1500) | `B = 2254` (1500 to 3200) | `B = 9878` (above 3200) |
+
+The status text on the third screen is spelled "DENGER" in the app itself.
+
 ## Hardware
 
 | Pin | Connection |
@@ -87,7 +98,7 @@ The slides describe the complete concept. The code and the photographed hardware
 |---|---|
 | QMC5883L reading, calibration offset, field magnitude | Implemented |
 | Three alert levels with buzzer | Implemented |
-| Bluetooth data to a phone app | Implemented |
+| Bluetooth data to an Android app (shows `B` and status) | Implemented |
 | OLED display in µT | Proposed (not in the code or the photo) |
 | Green / yellow / red LED indicators | Proposed (not in the code or the photo) |
 | Interrupt-driven alerts, µT calibration, cloud dashboard, GPS tagging, SMD PCB smartwatch form | Future work |
@@ -105,5 +116,5 @@ The slides describe the complete concept. The code and the photographed hardware
 Magneto_Resistive_Based_Alert_System_By_ESP32/
 ├── README.md
 ├── code/magnetic_field_alert/    Arduino (ESP32) sketch
-└── images/                       hardware setup and block diagram
+└── images/                       hardware setup, block diagram and app screenshots
 ```
