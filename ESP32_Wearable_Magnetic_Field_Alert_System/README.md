@@ -113,7 +113,7 @@ The slides describe the complete concept. The code and the photographed hardware
 ## Folder Structure
 
 ```
-Magneto_Resistive_Based_Alert_System_By_ESP32/
+ESP32_Wearable_Magnetic_Field_Alert_System/
 ├── README.md
 ├── code/magnetic_field_alert/    Arduino (ESP32) sketch
 └── images/                       hardware setup, block diagram and app screenshots

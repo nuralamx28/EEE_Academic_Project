@@ -13,7 +13,7 @@ Lab, hardware and simulation projects from my BSc in Electrical and Electronic E
 | 7 | [LMS Adaptive Noise Cancellation](LMS_Adaptive_Noise_Cancellation_By_Python) | Python | Reproduction of an LMS noise-cancellation paper |
 | 8 | [Op-Amp Based Adjustable Multiple Signal Generator](Op-Amp-Based_Adjustable_Multiple_Signal_By_OrCAD_PSpice) | OrCAD PSpice | Square, triangular and sine wave generator at 3 kHz |
 | 9 | [RLC Circuit Response](RLC_Circuit_Response_By_MATLAB) | MATLAB | App for the transient response of a series RLC circuit |
-| 10 | [Magneto-Resistive Based Alert System](Magneto_Resistive_Based_Alert_System_By_ESP32) | ESP32, QMC5883L | Wearable magnetic-field alert for pacemaker and ICD patients |
+| 10 | [Magneto-Resistive Based Alert System](ESP32_Wearable_Magnetic_Field_Alert_System) | ESP32, QMC5883L | Wearable magnetic-field alert for pacemaker and ICD patients |
 
 ## About
 
